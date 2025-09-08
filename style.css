@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    min-height: 100vh;
+    background-image: url(hassan.jpg);
+    background-size: cover;
+    background-position: center;
+}
+header{
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.6);
+}
+.logo{
+    color: #fff;
+    font-size: 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.logo span{
+    color: blue;
+    position: absolute;
+}
+.header-nav a{
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    margin-left: 40px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: .3s;
+}
+
+.header-nav a:hover{
+    color: blue;
+}
+.login-form{
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background: rgba(0,0,0,0.6);
+    padding: 10px 30px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+.login-form:hover{
+    box-shadow: 0 12px 12px rgba(0, 0, 0, 0.1);
+}
+.login-form h2{
+    color: #fff;
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+form{
+    margin: 10px 0;
+    padding: 10px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    width: 100%;
+}
+label{
+    color: #fff;
+    font-size: 15px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    align-self: flex-start;
+    margin-top: 10px;
+}
+input{
+    width: 100%;
+    height: 40px;
+    background: rgba(255,255,255,0.1);
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    padding: 0 10px;
+    margin-top: 5px;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+input::placeholder{
+    color: #fff;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+button{
+    width: 100%;
+    height: 40px;
+    background: blue;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+button:hover{
+    background: darkblue;
+}
+.login-form p{
+    color: #fff;
+    font-size: 14px;
+    font-weight: 300;
+    text-align: center;
+    margin-top: 10px;
+}
+.login-form p a{
+    color: blue;
+    text-decoration: none;
+}
+.login-form p a:hover{
+    text-decoration: underline;
+    color: #fff;
+}
+
